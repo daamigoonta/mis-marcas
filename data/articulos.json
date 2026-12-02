@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T19:51:42.996Z",
+ "actualizado": "2026-12-02T01:46:54.672Z",
  "instagramActivo": false,
  "marcas": [
   {
@@ -313,6 +313,20 @@
    "productos": [],
    "articulos": [
     {
+     "titulo": "Alexander McQueen Taps Virginia Burlina as Creative Director",
+     "enlace": "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
+     "fecha": "2026-12-02T01:39:46.000Z",
+     "resumen": "Summary Alexander McQueen and parent company Kering have appointed Virginia Burlina as the London-based fashion house's new creative directorMost recently head of design at Maison ",
+     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Falexander-mcqueen-taps-virginia-burlina-as-creative-director-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+     "titulo": "The Hypebeast Guide to Miami Art Week 2026",
+     "enlace": "https://hypebeast.com/2026/12/hypebeast-guide-miami-art-week-2026-basel",
+     "fecha": "2026-12-01T20:10:58.000Z",
+     "resumen": "The post-holiday slump never quite hits the American art world. Whether you're an artist, gallerist, dealer, advisor, or perhaps someone who just wants in on the action, the great ",
+     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fhypebeast-guide-miami-art-week-2026-basel-0-1.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
      "titulo": "Christian Louboutin’s Holiday Gift Guide: Luxury Essentials & Standout Statements",
      "enlace": "https://hypebeast.com/2026/12/christian-louboutins-holiday-gift-guide-2026-luxury-essentials",
      "fecha": "2026-12-01T18:00:35.000Z",
@@ -507,20 +521,6 @@
      "fecha": "2026-11-30T12:26:36.000Z",
      "resumen": "Summary Dior has officially appointed Grammy and Emmy award-winning singer and actress Sabrina Carpenter as a new global ambassador for Jonathan Anderson's collectionsCarpenter has",
      "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fdior-taps-sabrina-carpenter-as-global-ambassador-jonathan-anderson-collections-000.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-     "titulo": "Adobe MAX Miami Unveils New Innovations Built to Keep Creatives in Control",
-     "enlace": "https://hypebeast.com/2026/11/adobe-max-2026-miami-update-announcement",
-     "fecha": "2026-11-30T10:51:24.000Z",
-     "resumen": "?si=bMARVF3U8XCMLD6z In recent years, Adobe has leveraged AI to amplify creative possibilities. With its generative AI tools and the Firefly creative studio helping to level up des",
-     "imagen": "https://hypebeast.com/image/2026/11/24/adobe-max-2026-miami-update-announcement-1.jpg"
-    },
-    {
-     "titulo": "Official Images of the Nike Book 2 \"Christmas\" Place Devin Booker on the Naughty List",
-     "enlace": "https://hypebeast.com/2026/11/nike-book-2-christmas-io7943-600-release-info",
-     "fecha": "2026-11-30T10:27:24.000Z",
-     "resumen": "Summary Nike Basketball has unveiled official images of the Nike Book 2 \"Christmas,\" placing Devin Booker on the \"Naughty\" side of its 2026 holiday collectionThe silhouette feature",
-     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fnike-book-2-christmas-io7943-600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
     }
    ],
    "avisos": [
@@ -703,7 +703,7 @@
     {
      "titulo": "Ying Yang Sweatpants Grey Melange",
      "enlace": "https://nude-project.com/products/ying-yang-sweatpants-grey-melange",
-     "imagen": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/L12_0915.webp?v=1795709700",
+     "imagen": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/L12_0921.webp?v=1795709700",
      "precio": "79.00",
      "fecha": "2026-12-01T17:01:56+01:00",
      "primeraVez": "2026-12-01T19:51:42.996Z"
@@ -1753,6 +1753,22 @@
    "publicaciones": [],
    "productos": [
     {
+     "titulo": "NEEDLE PUNCH SIDE POUCH",
+     "enlace": "https://www.stussy.com/products/134268-needle-punch-side-pouch-olive",
+     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/134268_OLIV_1.jpg?v=1796167593",
+     "precio": "50.00",
+     "fecha": "2026-12-01T15:29:22-08:00",
+     "primeraVez": "2026-12-02T01:46:54.672Z"
+    },
+    {
+     "titulo": "NEEDLE PUNCH BACKPACK",
+     "enlace": "https://www.stussy.com/products/134265-needle-punch-backpack-olive",
+     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/134265_OLIV_1.jpg?v=1796167578",
+     "precio": "80.00",
+     "fecha": "2026-12-01T15:28:58-08:00",
+     "primeraVez": "2026-12-02T01:46:54.672Z"
+    },
+    {
      "titulo": "WOVEN TOTE BAG",
      "enlace": "https://www.stussy.com/products/134263-woven-tote-bag-red",
      "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/134263_REDD_1.jpg?v=1796079246",
@@ -2214,22 +2230,6 @@
      "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1140401_BLAC_3.jpg?v=1792530992",
      "precio": "90.00",
      "fecha": "2026-11-06T09:42:39-08:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "BRUSHED WOOL WESTERN SHIRT",
-     "enlace": "https://www.stussy.com/products/1110405-brushed-wool-western-shirt-black",
-     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1110405_BLAC_3.jpg?v=1793648722",
-     "precio": "200.00",
-     "fecha": "2026-11-06T09:42:38-08:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "MOLESKIN HOODED OVERSHIRT",
-     "enlace": "https://www.stussy.com/products/1110396-moleskin-hooded-overshirt-blue",
-     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1110396_BLUE_4.jpg?v=1793648690",
-     "precio": "190.00",
-     "fecha": "2026-11-06T09:42:37-08:00",
      "primeraVez": "2026-11-10T00:48:20.422Z"
     }
    ],
