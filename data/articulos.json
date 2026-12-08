@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T19:00:13.979Z",
+ "actualizado": "2026-12-08T00:59:53.108Z",
  "instagramActivo": false,
  "marcas": [
   {
@@ -1753,6 +1753,14 @@
    "publicaciones": [],
    "productos": [
     {
+     "titulo": "DENIM TRUCKER JACKET",
+     "enlace": "https://www.stussy.com/products/115980-denim-trucker-jacket-rinsed-indigo",
+     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/115980_RIIN_3.jpg?v=1785170747",
+     "precio": "195.00",
+     "fecha": "2026-12-07T15:13:52-08:00",
+     "primeraVez": "2026-12-08T00:59:53.108Z"
+    },
+    {
      "titulo": "DOT SURF PUFF PRINT TEE",
      "enlace": "https://www.stussy.com/products/1905195-dot-surf-puff-print-tee-ash-heather",
      "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1905195_ASHH_1.jpg?v=1780350930",
@@ -2222,14 +2230,6 @@
      "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/1321285_BLAC_1.jpg?v=1793648987",
      "precio": "55.00",
      "fecha": "2026-11-06T09:42:50-08:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "ALPACA ZIP SWEATER",
-     "enlace": "https://www.stussy.com/products/117310-alpaca-zip-sweater-orange-ombre",
-     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/117310_OOMB_3.jpg?v=1793648973",
-     "precio": "200.00",
-     "fecha": "2026-11-06T09:42:49-08:00",
      "primeraVez": "2026-11-10T00:48:20.422Z"
     }
    ],
