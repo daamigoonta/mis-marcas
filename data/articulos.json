@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T18:54:26.891Z",
+ "actualizado": "2026-12-09T01:09:33.028Z",
  "instagramActivo": false,
  "marcas": [
   {
@@ -313,6 +313,13 @@
    "productos": [],
    "articulos": [
     {
+     "titulo": "Jeff Koons’ $1.2 Million Hublot Started With a Magic Trick",
+     "enlace": "https://hypebeast.com/2026/12/jeff-koons-1-2-million-hublot-mp-14-origin-interview",
+     "fecha": "2026-12-08T19:14:32.000Z",
+     "resumen": "Before Hublot could make a watch with Jeff Koons , it had to learn how to speak his language. “This is too big. This is too straight, this is too yellow, this is too red,” says Sad",
+     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fjeff-koons-1-2-million-hublot-mp-14-origin-interview-featured-image.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
      "titulo": "John Ross’ First Seventh Heaven Sneaker Comes With an Art Show",
      "enlace": "https://hypebeast.com/2026/12/john-ross-seventh-heaven-vans-old-skool-release",
      "fecha": "2026-12-08T18:12:50.000Z",
@@ -514,13 +521,6 @@
      "fecha": "2026-12-08T06:15:49.000Z",
      "resumen": "Summary An exceptionally rare Futura x Nike SB Dunk Low has surfaced online featuring a reflective silver finish and grey woodgrain detailingEmbroidered with Futura's signature at ",
      "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Frare-futura-nike-sb-dunk-low-collaboration-surfaces-online-000.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-     "titulo": "Hiroshi Fujiwara and CAREERING Expand \"HF\" Line With Pyramid Studs Ring",
-     "enlace": "https://hypebeast.com/2026/12/hiroshi-fujiwara-careering-hf010-collaboration-release-info",
-     "fecha": "2026-12-08T05:37:15.000Z",
-     "resumen": "Summary Hiroshi Fujiwara and CAREERING expand their \"HF\" series with the new HF010 ring.The accessory features sharp pyramid studs and a fragment design logo on the back.It officia",
-     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fhiroshi-fujiwara-x-careering-hf010-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
     }
    ],
    "avisos": [
@@ -1198,6 +1198,270 @@
    "publicaciones": [],
    "productos": [
     {
+     "titulo": "North Ecru Quarter Zip Knit",
+     "enlace": "https://scuffers.com/products/north-ecru-quarter-zip-knit",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_2296d0ed-0302-4226-bda1-d7e761109c57.jpg?v=1796142406",
+     "precio": "129.00",
+     "fecha": "2026-12-08T20:56:52+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "North Dark Quarter Zip Knit",
+     "enlace": "https://scuffers.com/products/north-dark-quarter-zip-knit",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_c045f855-ea5f-42ee-9095-33d259f2074d.jpg?v=1796142436",
+     "precio": "129.00",
+     "fecha": "2026-12-08T20:56:50+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "New Lili Brown Longsleeve",
+     "enlace": "https://scuffers.com/products/new-lili-brown-longsleeve",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_1_f5cce7ee-64fd-4a73-8ae9-c6f1a04e5300.jpg?v=1796381832",
+     "precio": "59.00",
+     "fecha": "2026-12-08T20:56:48+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "New Lili Grey Melange Longsleeve",
+     "enlace": "https://scuffers.com/products/new-lili-grey-melange-longsleeve",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_1_43357312-74e4-4af7-9613-b0df9a3d1db3.jpg?v=1796381875",
+     "precio": "59.00",
+     "fecha": "2026-12-08T20:56:47+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Trip Dark Brown T-Shirt",
+     "enlace": "https://scuffers.com/products/trip-dark-brown-t-shirt",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM3_0628939d-a3c6-41e6-91d7-1de6ea54fb79.jpg?v=1796142525",
+     "precio": "55.00",
+     "fecha": "2026-12-08T20:56:45+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Pinel Dark Knit",
+     "enlace": "https://scuffers.com/products/pinel-dark-green-knit",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_ff93d3ef-827c-40d4-bddd-d024a70f5cfb.jpg?v=1796142623",
+     "precio": "129.00",
+     "fecha": "2026-12-08T20:56:43+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Pinel Camo Knit",
+     "enlace": "https://scuffers.com/products/pinel-camo-knit",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_930ef9cd-36a6-46c4-be14-897f7b5ea853.jpg?v=1796142774",
+     "precio": "129.00",
+     "fecha": "2026-12-08T20:56:42+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Ribeye Denim Light Blue Puffer",
+     "enlace": "https://scuffers.com/products/ribeye-denim-light-blue-puffer",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_c1b5ff6d-265f-4e9e-8c0d-5702bde030a5.jpg?v=1796142822",
+     "precio": "209.00",
+     "fecha": "2026-12-08T20:56:40+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Ribeye Denim Dark Puffer",
+     "enlace": "https://scuffers.com/products/ribeye-denim-dark-puffer",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_6b920818-60ca-4073-a981-840f30d80e68.jpg?v=1796142891",
+     "precio": "209.00",
+     "fecha": "2026-12-08T20:56:38+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Paula Yellow Zipper",
+     "enlace": "https://scuffers.com/products/paula-green-zipper",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_3cc7d6c9-a8d5-4283-9886-bb4f2e4a5571.jpg?v=1796382964",
+     "precio": "99.00",
+     "fecha": "2026-12-08T20:56:37+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Paula Grey Melange Zipper",
+     "enlace": "https://scuffers.com/products/paula-grey-melange-zipper",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_9eda4570-bcf5-41aa-a738-5d45c6b0da79.jpg?v=1796382993",
+     "precio": "99.00",
+     "fecha": "2026-12-08T20:56:35+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Altered Burgundy Hoodie",
+     "enlace": "https://scuffers.com/products/altered-burgundy-hoodie",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_0730ddd1-a17e-4433-b68e-d287329f4489.jpg?v=1796142922",
+     "precio": "109.00",
+     "fecha": "2026-12-08T20:56:33+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Truelove Pink Belt",
+     "enlace": "https://scuffers.com/products/truelove-pink-belt",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/SCUFFERS_11158.jpg?v=1796294356",
+     "precio": "49.00",
+     "fecha": "2026-12-08T20:56:32+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Truelove Brown Belt",
+     "enlace": "https://scuffers.com/products/truelove-brown-belt",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/SCUFFERS_11163.jpg?v=1796294375",
+     "precio": "49.00",
+     "fecha": "2026-12-08T20:56:30+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Iron Green Zipper",
+     "enlace": "https://scuffers.com/products/iron-green-zipper",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_bea60507-846b-4a88-97e6-9d3bf2ed53ce.jpg?v=1796143022",
+     "precio": "119.00",
+     "fecha": "2026-12-08T20:56:28+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Iron Brown Zipper",
+     "enlace": "https://scuffers.com/products/iron-brown-zipper",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_5433aafb-bbc7-43c0-a70c-9ccc2314cb25.jpg?v=1796143065",
+     "precio": "119.00",
+     "fecha": "2026-12-08T20:56:26+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Tile AG Ring",
+     "enlace": "https://scuffers.com/products/tile-ag-ring",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/2026_11_31drop9_01.jpg?v=1796295696",
+     "precio": "49.00",
+     "fecha": "2026-12-08T20:56:24+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Jean Keychain",
+     "enlace": "https://scuffers.com/products/jean-keychain",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/SCUFFERS_11151.jpg?v=1796294314",
+     "precio": "35.00",
+     "fecha": "2026-12-08T20:56:23+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Rush Pink Longsleeve",
+     "enlace": "https://scuffers.com/products/rush-pink-longsleeve",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_bdafa0b0-6cae-4975-b985-b3f7a7bb971f.jpg?v=1796143170",
+     "precio": "69.00",
+     "fecha": "2026-12-08T20:56:21+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Rush Green Longsleeve",
+     "enlace": "https://scuffers.com/products/rush-green-longsleeve",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_e2b313c5-e4d1-4d3c-9a4f-f20c65055ab5.jpg?v=1796143211",
+     "precio": "69.00",
+     "fecha": "2026-12-08T20:56:19+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Trip White T-Shirt",
+     "enlace": "https://scuffers.com/products/trip-white-t-shirt",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_4c7392ff-e7c1-4c77-8c4b-18cb7750aa6c.jpg?v=1796143255",
+     "precio": "55.00",
+     "fecha": "2026-12-08T20:56:18+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Lop Blue Pants",
+     "enlace": "https://scuffers.com/products/lop-blue-pants",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_114eb685-0efd-4034-bec0-34047e431647.jpg?v=1796143297",
+     "precio": "125.00",
+     "fecha": "2026-12-08T20:56:16+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Sleepy Black Cap",
+     "enlace": "https://scuffers.com/products/sleepy-black-cap-1",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/SCUFFERS_11417.jpg?v=1796390810",
+     "precio": "45.00",
+     "fecha": "2026-12-08T20:56:14+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Guapa Dark Grey Sweatpants",
+     "enlace": "https://scuffers.com/products/guapa-dark-grey-sweatpants",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_1_697a6675-4626-44a1-a206-5cee6e7b5dd4.jpg?v=1796739696",
+     "precio": "95.00",
+     "fecha": "2026-12-08T20:56:12+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Guapa Dark Grey Zipper",
+     "enlace": "https://scuffers.com/products/guapa-dark-grey-zipper",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_1_8fca1ec0-f386-4b95-b11a-a5e8423b83ed.jpg?v=1796383524",
+     "precio": "99.00",
+     "fecha": "2026-12-08T20:56:11+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "7Pocket Grey Melange Sweatpants",
+     "enlace": "https://scuffers.com/products/7pocket-grey-melange-sweatpants",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_f6bcaaf5-c6ba-4d75-bad6-92b13d2b25bc.jpg?v=1796143364",
+     "precio": "99.00",
+     "fecha": "2026-12-08T20:56:09+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "7Pocket Black Sweatpants",
+     "enlace": "https://scuffers.com/products/7pocket-black-sweatpants",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_acb52b26-d897-435d-986b-1ec0f56fffe1.jpg?v=1796143388",
+     "precio": "99.00",
+     "fecha": "2026-12-08T20:56:07+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Rush White Camo Underwear",
+     "enlace": "https://scuffers.com/products/rush-white-camo-underwear",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_b07f71ae-dcf5-4369-9491-528d263a794f.jpg?v=1796199741",
+     "precio": "39.00",
+     "fecha": "2026-12-08T20:56:06+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Rush Black Camo Underwear",
+     "enlace": "https://scuffers.com/products/rush-black-camo-underwear",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_de110a1a-dc87-4d3b-8509-5ffdcef0149e.jpg?v=1796199763",
+     "precio": "39.00",
+     "fecha": "2026-12-08T20:56:04+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Manny Black Cap",
+     "enlace": "https://scuffers.com/products/manny-grey-cap",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/GORRA_1.jpg?v=1796294230",
+     "precio": "55.00",
+     "fecha": "2026-12-08T20:56:02+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Altered Dark Hoodie",
+     "enlace": "https://scuffers.com/products/altered-dark-hoodie",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM4_64692042-0439-48f3-849c-f5cc7ec6ad00.jpg?v=1796199993",
+     "precio": "109.00",
+     "fecha": "2026-12-08T20:56:01+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Fog Black Beanie",
+     "enlace": "https://scuffers.com/products/fog-black-beanie",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/SCUFFERS_11407.jpg?v=1796390832",
+     "precio": "45.00",
+     "fecha": "2026-12-08T20:55:59+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
+     "titulo": "Fog Green Beanie",
+     "enlace": "https://scuffers.com/products/fog-green-beanie",
+     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/SCUFFERS_11410.jpg?v=1796390853",
+     "precio": "45.00",
+     "fecha": "2026-12-08T20:55:57+01:00",
+     "primeraVez": "2026-12-09T01:09:33.028Z"
+    },
+    {
      "titulo": "Camo Pink Ski Pants",
      "enlace": "https://scuffers.com/products/camo-pink-ski-pants",
      "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/4_detalles_pantaon_rosa_chico.jpg?v=1796203496",
@@ -1412,270 +1676,6 @@
      "precio": "95.00",
      "fecha": "2026-11-17T20:58:12+01:00",
      "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Nancy Dust Pink Bag",
-     "enlace": "https://scuffers.com/products/nancy-dust-pink-bag",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/Nancy_Dust_Pink_Bag_DROP8_1.jpg?v=1794839049",
-     "precio": "95.00",
-     "fecha": "2026-11-17T20:58:09+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Joe Green Jacket",
-     "enlace": "https://scuffers.com/products/joe-green-jacket",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM3_14bed69a-15cb-4e89-966f-60797aa92bbc.jpg?v=1794573815",
-     "precio": "209.00",
-     "fecha": "2026-11-17T20:58:07+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Joe Navy Jacket",
-     "enlace": "https://scuffers.com/products/joe-navy-jacket",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_361d8a8f-b292-407c-8d55-501b1033152a.jpg?v=1794573845",
-     "precio": "209.00",
-     "fecha": "2026-11-17T20:58:05+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Lof Pink Longsleeve",
-     "enlace": "https://scuffers.com/products/lof-pink-longsleeve",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM4_d6eecfda-6c08-41c2-8ae8-72e78c648739.jpg?v=1794573914",
-     "precio": "59.00",
-     "fecha": "2026-11-17T20:58:03+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Balotelli Red Zipper",
-     "enlace": "https://scuffers.com/products/balotelli-red-zipper",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_1_ff26f7d6-0846-4ff9-b036-b66f7c62bbf6.jpg?v=1795447200",
-     "precio": "119.00",
-     "fecha": "2026-11-17T20:58:02+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Champagne Silver Skirt",
-     "enlace": "https://scuffers.com/products/champagne-silver-skirt",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ChampagneSilverSkirt_DROP8_1.jpg?v=1794839198",
-     "precio": "69.00",
-     "fecha": "2026-11-17T20:58:00+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Social AG Necklace",
-     "enlace": "https://scuffers.com/products/social-ag-necklace",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/COL-1_1.jpg?v=1794839224",
-     "precio": "65.00",
-     "fecha": "2026-11-17T20:57:59+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Social AG Ring",
-     "enlace": "https://scuffers.com/products/social-ag-ring",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ANI-1_1.jpg?v=1794839246",
-     "precio": "49.00",
-     "fecha": "2026-11-17T20:57:57+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Balotelli Green Sweatpants",
-     "enlace": "https://scuffers.com/products/balotelli-green-sweatpants",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_1_5aacadec-d87a-444e-9f11-7f2a7c6649e5.jpg?v=1795447687",
-     "precio": "99.00",
-     "fecha": "2026-11-17T20:57:55+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Lacasa Navy T-Shirt",
-     "enlace": "https://scuffers.com/products/lacasa-navy-t-shirt",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_64949bb2-3d91-4863-9937-56aab06c352b.jpg?v=1794574023",
-     "precio": "55.00",
-     "fecha": "2026-11-17T20:57:54+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Lacasa Grey Melange Longsleeve",
-     "enlace": "https://scuffers.com/products/lacasa-grey-melange-longsleeve",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM4_5f25d22c-361e-4d33-8574-af9e4dd7a2f5.jpg?v=1794574060",
-     "precio": "79.00",
-     "fecha": "2026-11-17T20:57:52+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Not Double Star Hoodie",
-     "enlace": "https://scuffers.com/products/not-double-star-hoodie",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_9268d8bb-eaa5-416b-a7d7-55cc5b58675f.jpg?v=1794574113",
-     "precio": "109.00",
-     "fecha": "2026-11-17T20:57:51+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Not Double Leopard Hoodie",
-     "enlace": "https://scuffers.com/products/not-double-leopard-hoodie",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_cf382987-9268-428d-b983-4f4e554a714b.jpg?v=1794574133",
-     "precio": "109.00",
-     "fecha": "2026-11-17T20:57:49+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Balotelli Green Zipper",
-     "enlace": "https://scuffers.com/products/balotelli-green-zipper",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/2026_11_12_SCUFFERS_DROP_88862_8126ac63-d653-4ac8-b208-69f51fcb3c71.jpg?v=1794913627",
-     "precio": "119.00",
-     "fecha": "2026-11-17T20:57:47+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Balotelli Red Sweatpants",
-     "enlace": "https://scuffers.com/products/balotelli-red-sweatpants",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_7_1f99de24-cdce-4110-b28f-7c6cf7eb1585.jpg?v=1795447403",
-     "precio": "99.00",
-     "fecha": "2026-11-17T20:57:46+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Romantico Grey Knit Zipper",
-     "enlace": "https://scuffers.com/products/romantico-grey-knit-zipper",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_b3090e4d-5545-434f-b66d-a70ddb758de8.jpg?v=1794574213",
-     "precio": "99.00",
-     "fecha": "2026-11-17T20:57:44+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Romantico Ecru Knit Zipper",
-     "enlace": "https://scuffers.com/products/romantico-ecru-knit-zipper",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_537e8dee-efa6-4061-96df-779d8f931272.jpg?v=1794574245",
-     "precio": "99.00",
-     "fecha": "2026-11-17T20:57:43+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Balotelli Black Zipper",
-     "enlace": "https://scuffers.com/products/balotelli-black-zipper",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM_1_d2cdaeb7-0882-4653-b7e9-14b04daa5dbf.jpg?v=1795447335",
-     "precio": "99.00",
-     "fecha": "2026-11-17T20:57:41+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Ruth Brown Belt",
-     "enlace": "https://scuffers.com/products/ruth-brown-belt",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/2026_11_12_SCUFFERS_DROP_88928.jpg?v=1794839815",
-     "precio": "49.00",
-     "fecha": "2026-11-17T20:57:39+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Basic Red & Black Shorties",
-     "enlace": "https://scuffers.com/products/basic-red-black-shorties",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/packshoties_jpg.jpg?v=1794914658",
-     "precio": "45.00",
-     "fecha": "2026-11-17T20:57:37+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Kimi Grey Knit",
-     "enlace": "https://scuffers.com/products/kimi-grey-knit",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM3_06079e6a-981c-434e-af38-339ad51641b0.jpg?v=1794574310",
-     "precio": "99.00",
-     "fecha": "2026-11-17T20:57:36+01:00",
-     "primeraVez": "2026-11-18T00:58:26.918Z"
-    },
-    {
-     "titulo": "Raw Block Burgundy Longsleeve",
-     "enlace": "https://scuffers.com/products/raw-block-burgundy-longsleeve",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_d8564acb-92a2-488e-a7d6-9da2ab81dc26.jpg?v=1794327476",
-     "precio": "69.00",
-     "fecha": "2026-11-15T12:00:28+01:00",
-     "primeraVez": "2026-11-15T12:40:21.479Z"
-    },
-    {
-     "titulo": "Raw Block Navy Longsleeve",
-     "enlace": "https://scuffers.com/products/raw-block-navy-longsleeve",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM3_2711ddc9-ec23-42ed-b6ee-a95d68c9f11a.jpg?v=1794327578",
-     "precio": "69.00",
-     "fecha": "2026-11-15T12:00:27+01:00",
-     "primeraVez": "2026-11-15T12:40:21.479Z"
-    },
-    {
-     "titulo": "Raw Block Camo Longsleeve",
-     "enlace": "https://scuffers.com/products/raw-block-camo-longsleeve",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_834c6eb6-b352-4c35-b453-17b76a6cd33b.jpg?v=1794327618",
-     "precio": "69.00",
-     "fecha": "2026-11-15T12:00:25+01:00",
-     "primeraVez": "2026-11-15T12:40:21.479Z"
-    },
-    {
-     "titulo": "Club Leopard Zipper",
-     "enlace": "https://scuffers.com/products/club-leopard-zipper",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM2_5279a96c-d49e-4ad2-9cbd-a49149a41573.jpg?v=1794327657",
-     "precio": "119.00",
-     "fecha": "2026-11-15T12:00:23+01:00",
-     "primeraVez": "2026-11-15T12:40:21.479Z"
-    },
-    {
-     "titulo": "Sleepy Hollow Red Jacket",
-     "enlace": "https://scuffers.com/products/sleepy-hollow-red-jacket",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_4df41db1-d780-40c6-a733-92ef3b962b79.jpg?v=1794327704",
-     "precio": "159.00",
-     "fecha": "2026-11-15T12:00:18+01:00",
-     "primeraVez": "2026-11-15T12:40:21.479Z"
-    },
-    {
-     "titulo": "New Raw Black Puffer",
-     "enlace": "https://scuffers.com/products/new-raw-black-puffer",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_395454a4-39bb-4422-bb8c-801ca5ce030d.jpg?v=1793355530",
-     "precio": "249.00",
-     "fecha": "2026-11-08T12:40:02+01:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "New Raw Green Puffer",
-     "enlace": "https://scuffers.com/products/new-raw-green-puffer",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_104cfa1f-5aff-4d00-b76d-384acc1c3523.jpg?v=1793355563",
-     "precio": "249.00",
-     "fecha": "2026-11-08T12:40:00+01:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "Icecream Brown Longsleeve",
-     "enlace": "https://scuffers.com/products/icecream-brown-longsleeve",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_1b241129-c01a-4ee8-923b-29e4b169ec90.jpg?v=1793783778",
-     "precio": "59.00",
-     "fecha": "2026-11-08T12:39:58+01:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "Speck Dark Scarf",
-     "enlace": "https://scuffers.com/products/speck-dark-scarf",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/2026_11_04_SCUFFERS_DROP_82056.jpg?v=1793968941",
-     "precio": "49.00",
-     "fecha": "2026-11-08T12:39:57+01:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "Speck Dark Beanie",
-     "enlace": "https://scuffers.com/products/speck-dark-beanie",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/2026_11_06_SCUFFERS_ROPA2184.jpg?v=1794328443",
-     "precio": "45.00",
-     "fecha": "2026-11-08T12:39:55+01:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "Lavender Yellow Knit",
-     "enlace": "https://scuffers.com/products/lavender-yellow-knit",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_9df2b379-d175-4221-8080-46ea046a4494.jpg?v=1793355916",
-     "precio": "129.00",
-     "fecha": "2026-11-08T12:39:54+01:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
-    },
-    {
-     "titulo": "Lavender Grey Knit",
-     "enlace": "https://scuffers.com/products/lavender-grey-knit",
-     "imagen": "https://cdn.shopify.com/s/files/1/0035/9828/6912/files/ECOM1_afbd81d6-176c-4830-bb98-49f4d467548f.jpg?v=1793355947",
-     "precio": "129.00",
-     "fecha": "2026-11-08T12:39:52+01:00",
-     "primeraVez": "2026-11-10T00:48:20.422Z"
     }
    ],
    "articulos": [],
@@ -1923,7 +1923,7 @@
     {
      "titulo": "NEEDLE PUNCH SIDE POUCH",
      "enlace": "https://www.stussy.com/products/134268-needle-punch-side-pouch-olive",
-     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/134268_OLIV_1.jpg?v=1796167593",
+     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/134268_OLIV_1.jpg?v=1796764834",
      "precio": "50.00",
      "fecha": "2026-12-01T15:29:22-08:00",
      "primeraVez": "2026-12-02T01:46:54.672Z"
@@ -1931,7 +1931,7 @@
     {
      "titulo": "NEEDLE PUNCH BACKPACK",
      "enlace": "https://www.stussy.com/products/134265-needle-punch-backpack-olive",
-     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/134265_OLIV_1.jpg?v=1796167578",
+     "imagen": "https://cdn.shopify.com/s/files/1/0087/6193/3920/files/134265_OLIV_1.jpg?v=1796764819",
      "precio": "80.00",
      "fecha": "2026-12-01T15:28:58-08:00",
      "primeraVez": "2026-12-02T01:46:54.672Z"
