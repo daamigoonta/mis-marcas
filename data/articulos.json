@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T16:40:21.151Z",
+ "actualizado": "2026-12-19T20:58:04.692Z",
  "instagramActivo": false,
  "marcas": [
   {
@@ -313,6 +313,20 @@
    "productos": [],
    "articulos": [
     {
+     "titulo": "New Arrivals From HBX: Human Made",
+     "enlace": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12",
+     "fecha": "2026-12-19T16:33:56.000Z",
+     "resumen": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Futur",
+     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpolar-bear-fleece-jacket-beige-product-1-0d3d14a8_1797697862.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
+     "titulo": "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
+     "enlace": "https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
+     "fecha": "2026-12-19T16:29:30.000Z",
+     "resumen": "Summary Jacques Marie Mage reinterprets Julian’s glasses and the Korova Milk Bar’s lettering across two limited-edition framesThe Ludovico and Moloko Velocet are available to pre-o",
+     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fjmm-clockwork-orange-home.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
      "titulo": "The Air Force 1 That Doesn’t Wait for Clear Skies",
      "enlace": "https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies",
      "fecha": "2026-12-19T16:00:17.000Z",
@@ -507,20 +521,6 @@
      "fecha": "2026-12-18T08:18:42.000Z",
      "resumen": "Summary Makoto Shinkai announces his new animated feature film, Window between us, for 2027.The film features a sci-fi premise, taking place in an alternate \"Asia\" that is 200 mill",
      "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fmakoto-shinkai-window-between-us-film-announcment-2027-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-     "titulo": "The PSG x Air Jordan 5 \"Off-White\" Wears Its Age on the Midsole",
-     "enlace": "https://hypebeast.com/2026/12/psg-paris-saint-germain-air-jordan-5-off-white-obsidian-ju4907-100-release-info",
-     "fecha": "2026-12-18T08:02:41.000Z",
-     "resumen": "Name: PSG x Air Jordan 5 “Off White/Obsidian” Colorway: Off White/Obsidian-Sail-Deep Royal Blue SKU: JU4907-100 MSRP: $215 USD Release Date: January 16, 2027 Where to Buy: Nike Par",
-     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fft-PSG-paris-saint-germain-Air-Jordan-5-Off-White-Obsidian-JU4907-100-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-     "titulo": "HIDDEN.NY and UGG Reunite for a Stealthy Second Collab",
-     "enlace": "https://hypebeast.com/2026/12/ugg-by-hidden-by-collection-two-tasman-ii-1184850-bkca-hardware-boot-black-green-collaboration-release-info",
-     "fecha": "2026-12-18T08:00:54.000Z",
-     "resumen": "Name: Hidden NY x UGG Tasman II, Hardware Boot Colorway: Black/Green, Black/Green SKU: 1184850-BKCA, TBC MSRP: TBC Release Date: December 18 Where to Buy: HIDDENPPF HIDDEN.NY and U",
-     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Fugg-by-hidden-by-collection-two-tasman-ii-1184850-bkca-hardware-boot-black-green-collaboration-release-info.jpg?w=800&cbr=1&q=90&fit=max"
     }
    ],
    "avisos": [
@@ -1007,7 +1007,7 @@
     {
      "titulo": "Beaumont Hoodie Pink",
      "enlace": "https://nude-project.com/products/beaumont-hoodie-pink",
-     "imagen": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/L26_3165.webp?v=1796398284",
+     "imagen": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/3front_30f10721-b72e-4c67-907e-6877619c99de.webp?v=1796398303",
      "precio": "89.00",
      "fecha": "2026-12-10T15:59:46+01:00",
      "primeraVez": "2026-12-10T22:07:03.334Z"
@@ -1015,7 +1015,7 @@
     {
      "titulo": "Beaumont Hoodie Ash",
      "enlace": "https://nude-project.com/products/beaumont-hoodie-ash",
-     "imagen": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/L17_2206.webp?v=1796398186",
+     "imagen": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/IMG_2076.webp?v=1796660523",
      "precio": "89.00",
      "fecha": "2026-12-10T15:59:45+01:00",
      "primeraVez": "2026-12-10T22:07:03.334Z"
