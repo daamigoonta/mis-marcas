@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T13:49:33.311Z",
+ "actualizado": "2026-12-31T00:00:03.012Z",
  "instagramActivo": false,
  "marcas": [
   {
@@ -313,6 +313,13 @@
    "productos": [],
    "articulos": [
     {
+     "titulo": "8 Drops You Don't Want to Miss This Week",
+     "enlace": "https://hypebeast.com/2026/12/best-drops-december-week-5-neighborhood-carhartt-wip-nonnative",
+     "fecha": "2026-12-30T13:30:53.000Z",
+     "resumen": "With another week upon us, we have yet another installment of our product drops series. This week’s lineup is all about Japan’s New Year first-sale rush, with every release below l",
+     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fbest-drops-december-week-5-neighborhood-carhartt-wip-nonnative-000.jpg?w=800&cbr=1&q=90&fit=max"
+    },
+    {
      "titulo": "A Lando Calrissian 'Star Wars' Movie Is Reportedly Moving Forward at Lucasfilm",
      "enlace": "https://hypebeast.com/2026/12/lucasfilm-revives-donald-glover-lando-star-wars-film",
      "fecha": "2026-12-30T10:45:35.000Z",
@@ -514,13 +521,6 @@
      "fecha": "2026-12-29T09:46:26.000Z",
      "resumen": "Name: Air Jordan OG “Valentine’s Day” Colorway: University Red/Black SKU: JA6745-600 MSRP: $165 USD Release Date: 2027 Where to Buy: Nike Jordan Brand is celebrating Valentine's Da",
      "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fair-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
-    },
-    {
-     "titulo": "Carhartt WIP's 2027 JP Ravon Jacket Looks Fresh Off a Paint Job",
-     "enlace": "https://hypebeast.com/2026/12/carhartt-wip-2027-jp-ravon-jacket-release-info",
-     "fecha": "2026-12-29T09:40:18.000Z",
-     "resumen": "Summary Carhartt WIP is opening 2027 with a Japan-only version of the Ravon Jacket, a style drawn from its archiveScattered paint marks cover the full jacket, giving its heavyweigh",
-     "imagen": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2FftCarhartt-WIP-2027-JP-Ravon-Jacket-Release-Info.jpg?w=800&cbr=1&q=90&fit=max"
     }
    ],
    "avisos": [
@@ -621,7 +621,7 @@
    "publicaciones": [],
    "productos": [
     {
-     "titulo": "The Associate Hoodie Grey",
+     "titulo": "The Associate Hoodie Grey Melange",
      "enlace": "https://nude-project.com/products/the-associate-hoodie",
      "imagen": "https://cdn.shopify.com/s/files/1/0025/3725/9054/files/L_29_1071.webp?v=1798114029",
      "precio": "89.00",
